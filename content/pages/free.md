@@ -61,7 +61,7 @@ Check out [Northeastern's library](https://library.northeastern.edu/resource_di
 - [OnTheHub](https://neu.onthehub.com/WebStore/Security/SignIn.aspx?rurl=%2FWebStore%2FProductsByMajorVersionList.aspx%3F): Free and discounted software (VMware, Windows, and more).
 - [JetBrains IDEs](https://www.jetbrains.com/community/education/): Free education license.
 - [Azure](https://azureforeducation.microsoft.com/devtools)
-- [Notion](https://www.notion.com/product/notion-for-education): Students get the pro plan for free. Did you know that this content is on Notion?
+- [Notion](https://www.notion.com/product/notion-for-education): Students get the pro plan for free.
 - [Craft.do](https://dollarflightclub.com/student-and-teachers-discount/): Free 1-year license for students and teachers, reapply every 1 year for 5 years.
 - [Figma](https://www.figma.com/education/)
 - [Lucidchart](https://help.lucid.co/hc/en-us/articles/360049831771-Sign-up-for-a-free-Educational-account): Free with .edu email address.
