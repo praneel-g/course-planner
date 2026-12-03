@@ -33,13 +33,12 @@ Check out [Northeastern's library](https://library.northeastern.edu/resource_di
 - [StudentBeans](https://www.studentbeans.com/us)
 - [UniDays](https://www.myunidays.com/US/en-US)
 - [From You Flowers](https://www.fromyouflowers.com/gsh): Save 20% off normal product price. Only this specific link automatically applies the discount. Save up to 50% on Seasonal Specials in the "Grower's Collection" section.
-- [GrubHub+](https://www.amazon.com/prime/offer/GrubHub/student-discount): Requires Amazon Prime student subscription
 
 ## **Transport**
 
-- [MBTA Pass](https://www.northeastern.edu/commutingservices/mbta/student-discounted-semester-pass-program/): 11% discount on MBTA pass in Fall and Spring.
+- [MBTA Pass](https://huskycard.northeastern.edu/mbta/): 11% discount on MBTA pass in Fall and Spring.
 - [Amtrak](https://www.amtrak.com/student-discounts)
-- [Bluebikes](https://www.northeastern.edu/commutingservices/bicycling/discounted-blue-bike-sharing-program/): Use the program code `HUSKY`.
+- [Bluebikes](https://pref.northeastern.edu/bike/): Use the program code `HUSKY`.
 - [Zipcar](https://www.zipcar.com/universities/northeastern-university)
 - [AVIS Car Rentals](https://www.avis.com/en/association/A672012): Up to 25% off a rental. Link already includes code (`A672012`).
 
@@ -62,7 +61,7 @@ Check out [Northeastern's library](https://library.northeastern.edu/resource_di
 - [JetBrains IDEs](https://www.jetbrains.com/community/education/): Free education license.
 - [Azure](https://azureforeducation.microsoft.com/devtools)
 - [Notion](https://www.notion.com/product/notion-for-education): Students get the pro plan for free.
-- [Craft.do](https://dollarflightclub.com/student-and-teachers-discount/): Free 1-year license for students and teachers, reapply every 1 year for 5 years.
+- [Craft.do](https://www.craft.do/education): Free Education plan for students and teachers with a school email, re-verified every year.
 - [Figma](https://www.figma.com/education/)
 - [Lucidchart](https://help.lucid.co/hc/en-us/articles/360049831771-Sign-up-for-a-free-Educational-account): Free with .edu email address.
 - [Milanote](https://help.milanote.com/en/articles/3600867-can-i-have-a-discount): Contact support for a discount.
@@ -70,7 +69,7 @@ Check out [Northeastern's library](https://library.northeastern.edu/resource_di
 
 ## **Academic and career**
 
-- [VMock](https://www.vmock.com/northeastern): AI resume review tool
+- [Quinncia](https://careers.northeastern.edu/resources/quinncia/): AI resume and interview review tool
 
 ## **Other**
 

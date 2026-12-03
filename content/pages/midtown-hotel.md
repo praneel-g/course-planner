@@ -1,4 +1,3 @@
-- [Dorm specifications](https://northeastern.edu/housing/midtown-hotel)
 - Hotel rooms
 - Air conditioning
 

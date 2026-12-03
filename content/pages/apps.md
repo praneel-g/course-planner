@@ -13,15 +13,8 @@ Husky card on your phone.
 View your schedule, grades, meal plan, husky card balance, and more.
 
 - [Website](https://northeastern.service-now.com/tech?id=kb_article&sys_id=bfe8951c1b14b0105ad79683b24bcbeb)
-- [App Store](https://apps.apple.com/us/app/nugo/id950690549)
-- [Play Store](https://play.google.com/store/apps/details?id=edu.neu.mobile.myneu&hl=en&gl=US)
 
 If you get a log in error, press the back button (once or twice) until you reach the main screen of the app.
-
-### Mentorhub NU
-
-- [App store](https://apps.apple.com/us/app/mentorhub-nu/id1573608578)
-- [Playstore](https://play.google.com/store/apps/details?id=org.mentorhubapp.neuapp)
 
 ### Canvas Student
 

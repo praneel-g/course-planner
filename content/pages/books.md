@@ -4,4 +4,4 @@
 - [textbooknova.com](https://textbooknova.com/)
 - [manybooks.net](https://manybooks.net/)
 - [bookguru.net](http://bookguru.net/)
-- [libgen.lc](http://libgen.lc/) or [libgen.is](https://libgen.is/)
+- [libgen.is](https://libgen.is/)

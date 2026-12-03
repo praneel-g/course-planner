@@ -1,4 +1,3 @@
-- [Dorm specifications](https://northeastern.edu/housing/westin)
 - Hotel rooms
 - Air conditioning
 - Includes pillows, bedsheets, blankets, microfrige

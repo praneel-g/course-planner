@@ -1,4 +1,3 @@
-- [Dorm specifications](https://www.northeastern.edu/housing/39daltonstreet/)
 - No longer Hotel rooms
 - Air conditioning
 - ~~Includes pillows, bedsheets, blankets, microfrige~~

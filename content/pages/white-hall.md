@@ -1,4 +1,3 @@
-- [Dorm specifications](https://northeastern.edu/housing/white-hall)
 - 1-, 2-, 3-, 4-person rooms
   - Quads are usually larger corner rooms
   - Carpeted floors
