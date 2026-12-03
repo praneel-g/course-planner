@@ -2,7 +2,7 @@
   {
     "id": "dc99abc7-f55a-48a7-a141-9c701e7f8de7",
     "title": "Housing Online",
-    "url": "https://neuidmsso.neu.edu/rmsmercury",
+    "url": "https://mercury.neu.edu/page/HousingOnline",
     "description": "Housing, roommate info, and more",
     "iconSlug": "FaFile",
     "categoryIds": [
@@ -141,7 +141,7 @@
   {
     "id": "c80ee8ee-9d8c-44ea-aad7-89bc842a182d",
     "title": "Meal Plan",
-    "url": "https://nubanner.neu.edu/ssomanager/c/SSB?pkg=bzskoacc.p_selmp",
+    "url": "https://mercury.neu.edu/page/MealPlanOnline",
     "description": "Opt out of meal plans",
     "iconSlug": "FaRegThumbsDown",
     "categoryIds": [
@@ -217,7 +217,7 @@
   {
     "id": "18a48335-77af-4bf7-93da-2d82aad63650",
     "title": "Grades",
-    "url": "https://nubanner.neu.edu/ssomanager/c/SSB?pkg=bwskogrd.P_ViewTermGrde",
+    "url": "https://nubanner.neu.edu/StudentSelfService/ssb/studentGrades",
     "description": "View grades and GPA",
     "iconSlug": "FaFile",
     "categoryIds": [
@@ -255,7 +255,7 @@
   {
     "id": "60c58f7b-a8a8-4d6a-8a10-0e703f6c43ce",
     "title": "Trace",
-    "url": "https://www.applyweb.com/eval/shibboleth/neu/36892",
+    "url": "https://northeastern.bluera.com/",
     "description": "View and submit professor evaluations",
     "iconSlug": "FaFile",
     "categoryIds": [
@@ -268,7 +268,7 @@
   {
     "id": "96464a7b-7d88-4cac-af33-8881e1d0977e",
     "title": "Transcript",
-    "url": "https://nubanner.neu.edu/ssomanager/c/SSB?pkg=bwskotrn.P_ViewTermTran",
+    "url": "https://nubanner.neu.edu/StudentSelfService/ssb/academicTranscript",
     "description": "View your academic transcript",
     "iconSlug": "FaFile",
     "categoryIds": [
@@ -386,7 +386,7 @@
   {
     "id": "afc86bc6-906b-4961-a92a-e100060757a5",
     "title": "Registrar",
-    "url": "https://nubanner.neu.edu/ssomanager/c/SSB?pkg=twbkwbis.P_GenMenu?name=bmenu.P_StuMainMnu",
+    "url": "https://nubanner.neu.edu/StudentSelfService/ssb/studentProfile",
     "description": "View registration, student info, and attendance",
     "iconSlug": "FaFile",
     "categoryIds": [

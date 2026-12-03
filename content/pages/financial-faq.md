@@ -29,6 +29,6 @@ There is a table that contains the "due date” (deadline) and “current due”
 
 To see a list of all holds,
 
-- Go to [Registrar Self Service](https://nubanner.neu.edu/ssomanager/c/SSB?pkg=twbkwbis.P_GenMenu%3Fname%3Dbmenu.P_StuMainMnu)
+- Go to [Registrar Self Service](https://nubanner.neu.edu/StudentSelfService/ssb/studentProfile)
 - Click on “Student Account”
 - Click on “View Holds”
