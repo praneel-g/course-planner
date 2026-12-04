@@ -1,20 +1,12 @@
 ## Northeastern Apps
 
-### CBORD Mobile ID
+### GET Mobile
 
 Husky card on your phone.
 
 - [Website](https://huskycard.northeastern.edu/mobile-id-app/)
-- [App Store](https://apps.apple.com/us/app/cbord-mobile-id-for-cs-gold/id568142966)
-- [Play Store](https://play.google.com/store/apps/details?id=com.cbord.csg.mobileid&hl=en)
-
-### NUGO
-
-View your schedule, grades, meal plan, husky card balance, and more.
-
-- [Website](https://northeastern.service-now.com/tech?id=kb_article&sys_id=bfe8951c1b14b0105ad79683b24bcbeb)
-
-If you get a log in error, press the back button (once or twice) until you reach the main screen of the app.
+- [App Store](https://apps.apple.com/us/app/get-mobile/id844091049)
+- [Play Store](https://play.google.com/store/apps/details?id=com.cbord.get)
 
 ### Canvas Student
 
@@ -28,7 +20,7 @@ SAIL has been decommissioned. What's SAIL?
 
 - [Website](https://nupd.northeastern.edu/safezone)
 - [Play Store](https://play.google.com/store/apps/details?id=com.criticalarc.safezoneapp)
-- [App Store](https://apps.apple.com/au/app/safezone/id533054756)
+- [App Store](https://apps.apple.com/us/app/safezone/id533054756)
 
 ### RedEye
 
